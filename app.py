@@ -61,7 +61,7 @@ mask_mode = st.sidebar.radio(
 
 # ─── data loading ────────────────────────────────────────────────────────────
 def rda_url(year: int, dom: str, code: str, var: str) -> str:
-    base = "https://thredds.rda.ucar.edu/thredds/dodsC/files/g/d633001_nc/"
+    base = "https://tds.gdex.ucar.edu/thredds/dodsC/files/d633001/"
     if dom == "sfc":
         tail = f"e5.moda.an.sfc.128_{code}_{var}.ll025sc."
     else:

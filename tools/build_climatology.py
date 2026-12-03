@@ -58,7 +58,7 @@ PLEVELS = [1000, 975, 925, 850, 700, 500, 300, 250, 100, 50, 10]
 
 
 def rda_monthly_url(year: int, dom: str, code: str, var: str, suffix: str) -> str:
-    base = "https://thredds.rda.ucar.edu/thredds/dodsC/files/g/d633001_nc/"
+    base = "https://tds.gdex.ucar.edu/thredds/dodsC/files/d633001/"
     fname = f"e5.moda.an.{dom}.128_{code}_{var}.ll025{suffix}.{year}010100_{year}120100.nc"
     return f"{base}e5.moda.an.{dom}/{year}/{fname}"
 

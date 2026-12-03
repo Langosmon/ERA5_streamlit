@@ -227,7 +227,7 @@ def load_field_cached(url: str, vname: str, plevel: Optional[int],
 # ─────────── ERA5 LAND-SEA MASK ──────────────────────────────────────────────
 # Static field, fetched once from RDA invariants. Values: 1=land, 0=sea,
 # fractional at coasts (≥0.5 is ECMWF's standard land definition).
-LSM_URL = ("https://thredds.rda.ucar.edu/thredds/dodsC/files/g/d633000/"
+LSM_URL = ("https://tds.gdex.ucar.edu/thredds/dodsC/files/d633000/"
            "e5.oper.invariant/197901/e5.oper.invariant.128_172_lsm.ll025sc."
            "1979010100_1979010100.nc")
 
@@ -729,7 +729,7 @@ def render_footer(repo_url: str) -> None:
                     font-size:12px; color:{muted}; display:flex; gap:16px;
                     flex-wrap:wrap; justify-content:space-between;'>
           <span>Plot built from ERA5 via NCAR's
-            <a href='https://rda.ucar.edu/' target='_blank' style='color:{accent_text};'>RDA</a>.
+            <a href='https://gdex.ucar.edu/' target='_blank' style='color:{accent_text};'>NCAR GDEX</a>.
           </span>
           <span>
             <a href='{repo_url}' target='_blank' style='color:{accent_text}; text-decoration:none;'>source ↗</a>
